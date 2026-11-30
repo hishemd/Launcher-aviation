@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Flight Deck",
+      "hasCanvas": false,
+      "bodyTextLen": 292,
+      "bodyTextHash": "8868052d675904dded0712ef7478236746a5ae6de1ae7b01a26db74c37ed5f4e",
+      "bodyTextPrefix": "FLT DECK 29 NOV Z ET 00:00 20:23:45Z 20:23 LCL SIM NO GPS VFR BA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Flight Deck",
+      "hasCanvas": false,
+      "bodyTextLen": 292,
+      "bodyTextHash": "6526b0b89a562c2ee9d9348d30eb85cf8d23a4f9b59977e5aa548323bf906b9e",
+      "bodyTextPrefix": "FLT DECK 29 NOV Z ET 00:00 20:23:46Z 20:23 LCL SIM NO GPS VFR BA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text changed (247 -> 292 chars, hash mismatch)",
+    "mobile: body text replaced (similar length, page start changed)"
+  ]
+}

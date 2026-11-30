@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Flight Deck",
+      "hasCanvas": false,
+      "bodyTextLen": 247,
+      "bodyTextHash": "eacf5e3cb8e2759ef2bb2fc7ca8a20a5df87e6c0856695318c5f60eb9522842e",
+      "bodyTextPrefix": "FLT DECK --- Z ET 00:00 --:--:--Z --:-- LCL SIM NO GPS WX BATT -",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Flight Deck",
+      "hasCanvas": false,
+      "bodyTextLen": 292,
+      "bodyTextHash": "7c53d2167f0ed6b4475f92c546e87bb739d18e6a3950f46671d29af00b96fa4f",
+      "bodyTextPrefix": "FLT DECK 29 NOV Z ET 00:00 20:20:48Z 20:20 LCL SIM NO GPS VFR BA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

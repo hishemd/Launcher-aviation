@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="void_bg">#FF0A0C10</color>
+    <color name="panel">#FF141820</color>
+    <color name="bezel">#FF1E2430</color>
+    <color name="amber">#FFF5A623</color>
+    <color name="sky">#FF2A6FBF</color>
+    <color name="ground">#FF8B5A2B</color>
+    <color name="vfr">#FF2ECC71</color>
+    <color name="mvfr">#FF3498DB</color>
+    <color name="ifr">#FFE74C3C</color>
+    <color name="lifr">#FF9B59B6</color>
+    <color name="ink">#FFE8ECF0</color>
+</resources>

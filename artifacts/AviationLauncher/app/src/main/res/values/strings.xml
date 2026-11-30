@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flight Deck</string>
+    <string name="enable_sensors">ENABLE GYRO</string>
+    <string name="cage">CAGE</string>
+    <string name="weather">WX</string>
+    <string name="apps">APPS</string>
+    <string name="fuel">FUEL</string>
+    <string name="call">CALL</string>
+    <string name="map">MAP</string>
+    <string name="msg">MSG</string>
+    <string name="menu">MENU</string>
+    <string name="icao_hint">ICAO (e.g. OEJN)</string>
+    <string name="fetch_metar">FETCH</string>
+</resources>

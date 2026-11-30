@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Flight Deck</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 1200px; height: 630px; overflow: hidden; background: #07080B; }
+  svg { display: block; width: 1200px; height: 630px; }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <clipPath id="screen">
+      <rect x="18" y="18" width="1164" height="594" rx="14"/>
+    </clipPath>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="#07080B"/>
+
+  <g clip-path="url(#screen)">
+    <!-- hard sky / ground — flat fields, not a wash -->
+    <rect x="0" y="0" width="1200" height="318" fill="#1D6CB5"/>
+    <rect x="0" y="318" width="1200" height="312" fill="#6A4A28"/>
+    <rect x="0" y="314" width="1200" height="8" fill="#F4F1EA"/>
+    <rect x="0" y="314" width="1200" height="2" fill="#07080B" opacity="0.28"/>
+
+    <!-- pitch ladder, kept outside the title block -->
+    <g stroke="#F4F1EA" stroke-width="3" stroke-linecap="square">
+      <path d="M168 250 H248 M952 250 H1032"/>
+      <path d="M188 198 H248 M952 198 H1012"/>
+      <path d="M168 386 H248 M952 386 H1032"/>
+      <path d="M188 438 H248 M952 438 H1012"/>
+    </g>
+
+    <!-- speed and altitude tapes -->
+    <rect x="36" y="36" width="86" height="558" fill="#07080B"/>
+    <rect x="1078" y="36" width="86" height="558" fill="#07080B"/>
+    <g stroke="#9aa0ab" stroke-width="2">
+      <path d="M52 78 H100 M52 118 H112 M52 158 H100 M52 198 H112 M52 238 H100 M52 278 H112 M52 318 H112 M52 358 H100 M52 398 H112 M52 438 H100 M52 478 H112 M52 518 H100 M52 558 H112"/>
+      <path d="M1088 78 H1136 M1100 118 H1148 M1088 158 H1136 M1100 198 H1148 M1088 238 H1136 M1100 278 H1148 M1088 318 H1136 M1100 358 H1148 M1088 398 H1136 M1100 438 H1148 M1088 478 H1136 M1100 518 H1148 M1088 558 H1136"/>
+    </g>
+    <rect x="36" y="302" width="86" height="32" fill="none" stroke="#F0A202" stroke-width="3"/>
+    <rect x="1078" y="302" width="86" height="32" fill="none" stroke="#F0A202" stroke-width="3"/>
+
+    <!-- roll pointer, kept above the title -->
+    <path d="M600 40 L588 60 L612 60 Z" fill="#F0A202"/>
+
+    <rect x="0" y="0" width="1200" height="630" filter="url(#grain)" opacity="0.16"/>
+  </g>
+
+  <!-- charcoal bezel -->
+  <rect x="10" y="10" width="1180" height="610" rx="16" fill="none" stroke="#07080B" stroke-width="22"/>
+  <rect x="22" y="22" width="1156" height="586" rx="12" fill="none" stroke="#3a3428" stroke-width="2"/>
+
+  <!-- amber attitude symbol, level on the horizon -->
+  <g>
+    <rect x="392" y="311" width="150" height="14" rx="1" fill="#F0A202"/>
+    <rect x="658" y="311" width="150" height="14" rx="1" fill="#F0A202"/>
+    <rect x="392" y="311" width="14" height="30" rx="1" fill="#F0A202"/>
+    <rect x="794" y="311" width="14" height="30" rx="1" fill="#F0A202"/>
+    <rect x="584" y="298" width="32" height="32" fill="#F0A202"/>
+    <rect x="594" y="308" width="12" height="12" fill="#07080B"/>
+  </g>
+
+  <!-- title: stacked Flight / Deck, centered, clear of the symbol -->
+  <g font-family="Liberation Sans, sans-serif" font-weight="700" fill="#F6F1E6" text-anchor="middle">
+    <text id="flight" x="600" y="172" font-size="96" letter-spacing="46">FLIGHT</text>
+    <text id="deck" x="600" y="268" font-size="96" letter-spacing="46">DECK</text>
+  </g>
+
+  <!-- corner fasteners -->
+  <g fill="#12141a" stroke="#8a7a58" stroke-width="2">
+    <circle cx="36" cy="36" r="8"/>
+    <circle cx="1164" cy="36" r="8"/>
+    <circle cx="36" cy="594" r="8"/>
+    <circle cx="1164" cy="594" r="8"/>
+  </g>
+  <g stroke="#e6d3a8" stroke-width="1.5" stroke-linecap="round">
+    <path d="M29 36 H43 M1157 36 H1171 M36 29 V43 M1164 29 V43"/>
+    <path d="M29 594 H43 M1157 594 H1171 M36 587 V601 M1164 587 V601"/>
+  </g>
+</svg>
+</body>
+</html>

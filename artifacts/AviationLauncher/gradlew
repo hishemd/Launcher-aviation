@@ -1,0 +1,11 @@
+#!/bin/sh
+# Minimal bootstrap: prefer system gradle or download wrapper jar via CI.
+DIR="$(cd "$(dirname "$0")" && pwd)"
+if [ -f "$DIR/gradle/wrapper/gradle-wrapper.jar" ]; then
+  exec java -jar "$DIR/gradle/wrapper/gradle-wrapper.jar" "$@"
+fi
+if command -v gradle >/dev/null 2>&1; then
+  exec gradle -p "$DIR" "$@"
+fi
+echo "Gradle wrapper jar missing. Use CI or install Gradle 8.9+" >&2
+exit 1
